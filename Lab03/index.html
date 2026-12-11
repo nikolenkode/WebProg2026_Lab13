@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторна робота — варіант 11</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Лабораторна робота (варіант 11)</h1>
+
+  <h2>Завдання 1. Елементи D1–D5</h2>
+
+  <div class="stage">
+
+    <div class="item">
+      <div class="d1">D1</div>
+      <p>D1 — без границь</p>
+    </div>
+
+    <div class="item">
+      <div class="d1 d2">D2</div>
+      <p>D2 — границя solid 3px</p>
+    </div>
+
+    <div class="item">
+      <div class="d1 d3">D3</div>
+      <p>D3 — скруглення кутів</p>
+    </div>
+
+    <div class="item">
+      <div class="d1 d4">D4</div>
+      <p>D4 — тінь</p>
+    </div>
+
+    <div class="row-d5">
+      <div class="item">
+        <div class="d1 d5">D5</div>
+        <p>D5 — перетворення</p>
+      </div>
+    </div>
+
+  </div>
+
+  <h2>Завдання 2. Таблиця 8×3</h2>
+
+  <table class="data">
+    <thead>
+      <tr>
+        <th>Елемент</th>
+        <th>Властивість</th>
+        <th>Коментар</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="linear">D1</td>
+        <td class="radial">Границя</td>
+        <td rowspan="7" class="c-lilac">
+          Елементи D2–D5 мають однакову границю solid 3px. Решта
+          властивостей додається окремо: скруглення кутів, тінь
+          та геометричні перетворення.
+        </td>
+      </tr>
+      <tr>
+        <td class="c-yellow">D2</td>
+        <td class="c-green">border: 3px solid</td>
+      </tr>
+      <tr>
+        <td class="c-orange">D3</td>
+        <td class="c-yellow">border-radius: 10% 30% 50%</td>
+      </tr>
+      <tr>
+        <td class="c-green">D4</td>
+        <td class="c-orange">box-shadow: -8px 7px 2px 6px</td>
+      </tr>
+      <tr>
+        <td class="c-yellow">D5</td>
+        <td class="c-green">translate(300px, 0)</td>
+      </tr>
+      <tr>
+        <td class="c-orange">D5</td>
+        <td class="c-yellow">scale(1, 1.3)</td>
+      </tr>
+      <tr>
+        <td colspan="2" class="c-green">D5: rotate(-40deg) та skewX(-20deg)</td>
+      </tr>
+      <tr>
+        <td class="c-orange">Усього</td>
+        <td class="c-yellow">5 елементів</td>
+        <td class="c-green">D1–D5</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>

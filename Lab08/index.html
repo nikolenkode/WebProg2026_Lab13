@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота: шари та клавіші</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Тришарова структура</h1>
+    <p class="hint-line">Натисніть <b>F1</b>, щоб побачити довідку по клавішах.</p>
+
+    <section id="layer1" class="layer">
+      <h2>Шар 1: TABLE</h2>
+      <table id="mainTable">
+        <tr><th>Предмет</th><th>Оцінка</th></tr>
+        <tr><td>Математика</td><td>90</td></tr>
+        <tr><td>Фізика</td><td>85</td></tr>
+        <tr><td>Інформатика</td><td>95</td></tr>
+      </table>
+    </section>
+
+    <section id="layer2" class="layer">
+      <h2>Шар 2: UL</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="layer3" class="layer">
+      <h2>Шар 3: SPAN, A</h2>
+      <p>
+        <span class="mark">Корисне посилання:</span>
+        <a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a>
+      </p>
+    </section>
+
+    <aside id="comment" class="comment">
+      <b>Коментар:</b> ця таблиця (шар 1) містить предмети та оцінки студента.
+      Рядок заголовків позначено тегами &lt;th&gt;, дані - тегами &lt;td&gt;.
+    </aside>
+
+    <div id="help" class="help">
+      <h3>Довідка по клавішах</h3>
+      <ul>
+        <li><b>ї + 1</b> - показати лише шар 1 (TABLE)</li>
+        <li><b>ї + 2</b> - показати лише шар 2 (UL)</li>
+        <li><b>ї + 3</b> - показати лише шар 3 (SPAN, A)</li>
+        <li><b>ї + 4</b> - показати одночасно шари 2 і 3</li>
+        <li><b>Alt</b> - показати коментар до таблиці</li>
+        <li><b>Ctrl</b> - видалити коментар</li>
+        <li><b>F1</b> - показати / сховати цю довідку</li>
+      </ul>
+      <p class="small">Клавіші натискаються одночасно. Літера «ї» - це клавіша «]» у розкладці англійською.</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

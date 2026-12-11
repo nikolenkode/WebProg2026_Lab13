@@ -1,0 +1,62 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  max-width: 860px;
+  margin: 30px auto;
+  padding: 0 16px;
+  line-height: 1.7;
+  background: #fafaf5;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  color: #2c5f2d;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.35);
+}
+
+.quote {
+  font-style: italic;
+  border-left: 4px solid #2c5f2d;
+  padding-left: 14px;
+  margin: 18px 0;
+}
+
+.highlight {
+  background: #fff3a8;
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+.note {
+  font-size: 0.85em;
+  color: #666;
+}
+
+.accent {
+  font-weight: bold;
+  color: #b3541e;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+ul.first {
+  list-style-type: disc;
+}
+
+ol.second {
+  list-style-type: decimal;
+}
+
+ul.third {
+  list-style-type: "> ";
+}
+
+ul.fourth {
+  list-style-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23e67e22' stroke='%23b3541e' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+hr {
+  margin: 28px 0;
+  border: 0;
+  border-top: 2px solid #bbb;
+}

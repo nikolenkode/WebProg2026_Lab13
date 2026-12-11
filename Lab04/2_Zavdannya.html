@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Завдання 2 — посилання та курсор (варіант 11)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <h1>Завдання 2. Посилання та курсор</h1>
+
+  <h2>1. Звичайне посилання у вигляді кнопки із зображенням</h2>
+  <div class="area opaque">
+    <a class="btn-link" href="https://uk.wikipedia.org" target="_blank" title="Відкрити Вікіпедію">
+      <img src="button.png" width="160" height="50" alt="Перейти до Вікіпедії">
+    </a>
+    <span>← натисніть на кнопку, щоб відкрити Вікіпедію</span>
+  </div>
+
+  <h2>2. Локальні посилання</h2>
+  <div class="area opaque">
+    <p><a href="#section2">Перейти до розділу 4 (локальне посилання-текст)</a></p>
+
+    <p>
+      <a href="#top"><img src="up.png" width="60" height="60" alt="Вгору"></a>
+      ← локальне посилання-зображення: повернення на початок сторінки
+    </p>
+  </div>
+
+  <h2>3. Сегментована графіка (області чутливості)</h2>
+  <div class="area opaque">
+    <p>Натисніть на трикутник або п'ятикутник:</p>
+
+    <img src="map.png" width="400" height="200" alt="Трикутник і п'ятикутник" usemap="#shapes">
+    <map name="shapes">
+      <area shape="poly" coords="100,20,30,170,170,170" href="#triangle" alt="Трикутник" title="Трикутник">
+      <area shape="poly" coords="295,25,366,77,339,161,251,161,224,77" href="#pentagon" alt="П'ятикутник" title="П'ятикутник">
+    </map>
+  </div>
+
+  <h2>4. Курсор із зображенням</h2>
+  <div class="area cursor-zone" id="section2">
+    <p>
+      Наведіть курсор миші на цю область: вигляд курсора змінюється на задане
+      зображення (стрілка вправо), а якщо файл недоступний, використовується
+      стандартний курсор <b>e-resize</b>.
+    </p>
+  </div>
+
+  <h2>Довідка про фігури</h2>
+  <div class="area opaque">
+    <h3 id="triangle">Трикутник</h3>
+    <p>Багатокутник із трьома вершинами та трьома сторонами. Сума його кутів дорівнює 180°.</p>
+
+    <h3 id="pentagon">П'ятикутник</h3>
+    <p>Багатокутник із п'ятьма вершинами. Сума кутів опуклого п'ятикутника дорівнює 540°.</p>
+
+    <p><a href="#top">↑ На початок сторінки</a></p>
+  </div>
+
+</body>
+</html>

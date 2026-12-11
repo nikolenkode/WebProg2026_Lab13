@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота: регулярні вирази</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Дані студента</h1>
+
+    <form id="studentForm" novalidate>
+
+      <label for="faculty">Факультет і група</label>
+      <input type="text" id="faculty" name="faculty"
+             placeholder="С-т КН-21, ф т: ФІТ">
+
+      <label for="name">Ім'я студента</label>
+      <input type="text" id="name" name="name"
+             placeholder="І.О. Прізвище Шевченко"
+             pattern="І\.О\. Прізвище [А-ЯІЇЄҐ][а-яіїєґ']+(-[А-ЯІЇЄҐ][а-яіїєґ']+)?">
+
+      <label for="zk">Номер ЗК і телефон</label>
+      <input type="text" id="zk" name="zk"
+             placeholder="ЗК № 12345678, +380501234567">
+
+      <div class="buttons">
+        <button type="submit">Передати</button>
+        <button type="reset" id="resetBtn">Скасувати</button>
+      </div>
+    </form>
+
+    <div id="messages" class="messages"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

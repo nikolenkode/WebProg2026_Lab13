@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота: клієнтська частина</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Обробка чисел</h2>
+
+  <form method="get" action="server.html">
+    <fieldset>
+      <legend>Дані студента</legend>
+
+      <label>Назва групи:
+        <input type="text" name="group" required>
+      </label>
+
+      <label>Прізвище та ініціали:
+        <input type="text" name="student" required>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Числа для обробки</legend>
+
+      <label>Число 1: <input type="text" name="num1" required pattern="-?\d+([.,]\d+)?"></label>
+      <label>Число 2: <input type="text" name="num2" required pattern="-?\d+([.,]\d+)?"></label>
+      <label>Число 3: <input type="text" name="num3" required pattern="-?\d+([.,]\d+)?"></label>
+      <label>Число 4: <input type="text" name="num4" required pattern="-?\d+([.,]\d+)?"></label>
+      <label>Число 5: <input type="text" name="num5" required pattern="-?\d+([.,]\d+)?"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Варіант виводу результатів</legend>
+
+      <label>
+        <input type="radio" name="output" value="full" checked> Повний
+      </label>
+      <label>
+        <input type="radio" name="output" value="short"> Стислий
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Завдання</legend>
+
+      <label>Оберіть завдання:
+        <select name="task">
+          <option value="max">Максимум</option>
+          <option value="desc">За спаданням</option>
+          <option value="avg">Середнє значення</option>
+        </select>
+      </label>
+    </fieldset>
+
+    <div class="buttons">
+      <input type="submit" value="ВІДПРАВИТИ">
+      <input type="reset" value="СКАСУВАТИ">
+    </div>
+  </form>
+
+</body>
+</html>

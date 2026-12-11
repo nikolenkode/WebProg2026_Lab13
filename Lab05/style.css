@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; max-width: 520px; margin: 30px auto; }
+    fieldset { padding: 15px; }
+    label { display: block; margin-top: 10px; }
+    .buttons { margin-top: 15px; }

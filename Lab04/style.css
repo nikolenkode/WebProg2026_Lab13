@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 1900px;
+  margin: 0 auto;
+  padding: 20px 16px 60px;
+  color: #1a1a1a;
+  line-height: 1.6;
+
+  background-image: url("bg.png");
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: #7aa7dc;
+}
+
+h1, h2 {
+  text-shadow: 1px 1px 3px #fff;
+}
+h1 { text-align: center; }
+
+.area {
+  margin: 24px 0;
+  padding: 16px 20px;
+  border-radius: 8px;
+  display: flow-root;
+}
+
+.transparent {
+  background: transparent;
+  border: 2px dashed #0d2c54;
+  color: #0d2c54;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #fff;
+}
+
+.opaque {
+  background: #ffffff;
+  border: 2px solid #455a64;
+}
+
+.img1 {
+  border: 10px ridge #8d6e63;
+  margin: 0 16px 8px 0;
+}
+.img2 {
+  margin: 0 0 8px 16px;
+}
+
+.clip-box {
+  position: relative;
+  clear: both;
+  height: 150px;
+  margin-top: 16px;
+}
+.img3 {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  margin-left: -300px;
+  clip: rect(0px, 400px, 150px, 200px);
+}
+
+video, audio {
+  display: block;
+  margin: 10px auto;
+  max-width: 100%;
+}
+
+
+.cursor-zone {
+  cursor: url("cursor.png") 30 16, e-resize;
+  background: #fff8e1;
+  border: 2px solid #ff8f00;
+}
+
+a img { border: 0; }
+.btn-link { display: inline-block; }
+.btn-link img { vertical-align: middle; }

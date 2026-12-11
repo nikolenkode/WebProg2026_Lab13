@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding: 40px 15px;
+}
+
+h1 {
+  font-size: 22px;
+  margin-top: 0;
+}
+
+button {
+  background: #2d7ff9;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b66d6;
+}
+
+.result {
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+.result .ok  { color: #1b8a3a; }
+.result .bad { color: #c62828; }

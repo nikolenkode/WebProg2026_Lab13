@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота: обробка подій</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Обробка подій у JavaScript</h1>
+
+    <section class="block">
+      <h2>Зображення (IMG)</h2>
+      <p>
+        <b>Подвійний клік</b> (dblclick) по зображенню змінює його властивості.<br>
+        <b>Виведення курсору</b> (mouseout) за межі зображення відновлює початкові властивості.
+      </p>
+
+      <img id="img1"
+           src="photo.png"
+           width="200" height="150"
+           alt="Початковий опис"
+           title="Початкова підказка"
+           ondblclick="changeImage()">
+    </section>
+
+    <section class="block">
+      <h2>Таблиці (TABLE)</h2>
+      <p><b>Права кнопка миші</b> (contextmenu) по сторінці змінює колір фону всіх таблиць.</p>
+
+      <table>
+        <tr><th>A1</th><th>B1</th></tr>
+        <tr><td>1</td><td>2</td></tr>
+      </table>
+
+      <table>
+        <tr><th>A2</th><th>B2</th></tr>
+        <tr><td>3</td><td>4</td></tr>
+      </table>
+
+      <table>
+        <tr><th>A3</th><th>B3</th></tr>
+        <tr><td>5</td><td>6</td></tr>
+      </table>
+    </section>
+
+    <section class="block">
+      <h2>Перевірка обробника події error</h2>
+      <button id="btnRuntime">Згенерувати помилку виконання</button>
+      <button id="btnImage">Завантажити неіснуюче зображення</button>
+    </section>
+
+    <section class="block">
+      <h2>Журнал подій</h2>
+      <pre id="log"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
